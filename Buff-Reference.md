@@ -23,7 +23,8 @@ Housekeeper Buff|Up to +30% Boss|Do home quests up to the first house size upgra
 Soul Weapon|+10 M/Atk|Use a Soul Enchanter on the Challenger weapon. They drop for free or can be bought for 5M.
 Magnificent Soul|+3% M/Atk|Acquired from event shops or crafted from boss drops during the 5x Magnificent Soul Sunny Sunday. 1 in 7 chance per soul. Save for Genesis weapon if you have the Genesis pass.
 
-# Consumable Offensive Buffs
+# Consumable Buffs
+## Offensive Bossing Buffs
 Besides the food buffs, all of the following stack
 |Buff|Effect|How To Acquire
 |:-|:-:|:-
@@ -43,7 +44,7 @@ Baby Dragon Food|+7 atk for 20 min|Buy from Leafre General Store.
 Cider|+20 atk for 5 min|Buy from Doran in Showa Street Market. Doesn't stack.
 Ramen|+8 matk for 10 min|Buy from Bronze in Mushroom Shrine
 
-# Exp Boosts for Daily Players
+## Exp Boosts for Daily Players
 
 All of these boosts are event rewards
 
@@ -56,7 +57,7 @@ Berry Farm Tickets|Use ASAP. Diminishing benefit the higher level you are.
 
 Boosters and Berry Farm tickets require a small amount of grinding to use but provide a huge leveling advantage. Try to use them if possible.
 
-# Buffs for Grinding
+## Buffs for Grinding
 
 ### Experience Buffs
 All of the following exp boosts stack and are additive. Eg: 4x actually means +400%.
