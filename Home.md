@@ -1,7 +1,9 @@
 This is a guide for Global MapleStory Heroic Challenger World 4 (CW).  
 It covers all events, equipment, upgrades, and the order you should make those upgrades as well as every single method of boosting power I know of.  
-It will stop you from making mistakes and put you in a very good position to reach Challenger rank with no grinding.
-		
+It will stop you from making mistakes and put you in a very good position to reach Challenger rank with no grinding.  
+
+This guide ignores Quanah world. If you want to get a good badge in Quanah world make sure you transfer that character early enough that you can spend a few hundred hours grinding there.
+
 Note: Equipment upgrades rely on gambling. Average luck can get daily-only Challenger, but bad luck will require grinding to make up for it.   
 If you are in a different region, Interactive, or a future CW it will have inaccuracies
 
