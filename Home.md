@@ -21,5 +21,5 @@ If you are in a different region, Interactive, or a future CW it will have inacc
 |[11. Crafting Guide](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/11.-Crafting-Guide)|What to craft and how to level
 |[12. Familiar Guide](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/12.-Familiar-Guide)|Recommended familiars and badges
 |[13. Financial Breakdown](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/13.-Financial-Breakdown)|Income/Expense breakdown of a typical daily-only path to Challenger rank
-|[14. Boss Tips](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/14.-Boss-Tips)|Boss tips
+|[14. Boss Guides](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/14.-Boss-Guides)|Boss guides
 |[15. General Tips](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/15.-General-Tips)|Various bits of information brand new players should know
