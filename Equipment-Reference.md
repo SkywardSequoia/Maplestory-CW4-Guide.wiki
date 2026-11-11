@@ -5,6 +5,7 @@ Gear Progression | Start | Step up | Goal | How to get goal Equip
 **Ring2** | Event | Meister | 21* Guardian Angel | Guardian Angel Slime drop
 **Ring3** | Event | '' | 21* Superior Gollux | Buy with Gollux Coins.
 **Ring4** | Free lvl4 Skill Ring | '' | '' | Event
+**Passive Ring**|Free lvl4 Passive Ring| '' | '' |Event
 **Pendant1** | Free Dominator | Real Dominator | 21* Daybreak | Verus Hilla Drop
 **Pendant2** | Free Horntail | Rental | 21* Superior Gollux | Buy with Gollux Coins.
 **Earring** | Free Deus Sidus | Rental | 21* Superior Gollux | Gollux Drop
@@ -40,9 +41,9 @@ Priority|Upgrade Path
 4 | 17\* rings and Dominator pendant on SSF.
 5 | 20\* rings and Dominator pendant on SSF.
 6 | 20\* Everything else on SSF, Gollux first. Any slot with a 20\* no longer needs a rental.
-8 | Glowing cubes roll 2L Main Stat% {Potential}.
+8 | Glowing cubes roll 2L Main Stat% Potential.
 9 | 21* Everything on SSF
-Mistake | Glowing/Bright cubes rank Legendary {Potential} off DMT. Do this only if you missed DMT. Don't miss DMT.
+Mistake | Glowing/Bright cubes rank Legendary Potential off DMT. Do this only if you missed DMT. Don't miss DMT.
 NEVER | Any starforcing over 15\* off SSF. Never ever do this. SSF is every other Sunday.
 
 # After CW
