@@ -4,7 +4,7 @@ It will stop you from making mistakes and put you in a very good position to rea
 
 This guide ignores Quanah world. If you want to get a good badge in Quanah world make sure you transfer that character early enough that you can spend a few hundred hours grinding there.
 
-Note: Equipment upgrades rely on gambling. Average luck can get daily-only Challenger, but bad luck will require grinding to make up for it.   
+Note: Equipment upgrades rely on gambling. Average luck can get daily-only Challenger, but bad luck will require grinding to make up for it. Leaving your Quanah character in CW to do extra bossing will help offset mesos lost from bad luck.   
 If you are in a different region, Interactive, or a future CW it will have inaccuracies
 
 # Index	
