@@ -9,8 +9,8 @@ If you are in a different region, Interactive, or a future CW it will have inacc
 |Page|Contents
 |:-|:-
 |[1. FAQ](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/01.-FAQ)|Answers to common questions about CW
-|[2. Event Guide](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/02.-Event-Guide)|Important dates & event overview  
-|[3. Progression Outline](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/03.-Progression-Outline)|What your general progression should look like
+|[2. Progression Outline](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/02.-Progression-Outline)|What your general progression should look like
+|[3. Event Guide](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/03.-Event-Guide)|Important dates & event overview  
 |[4. Dailies Reference](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/04.-Dailies-&-Weeklies-Reference)|Dailies & weeklies important to clear CW
 |[5. Equipment Reference](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/05.-Equipment-Reference)|Equipment goals & upgrade order
 |[6. Drop% & Meso% Equips](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/06.-Drop%25-&-Meso%25-Equips)|Drop equips & upgrade order
