@@ -8,15 +8,15 @@ If you are in a different region, Interactive, or a future CW it will have inacc
 # Index	
 |Page|Contents
 |:-|:-
-|[1. FAQ](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/1.-FAQ)|Answers to common questions about CW
-|[2. Schedule](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/2.-Schedule)|Important dates  
-|[3. Progression Outline](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/3.-Progression-Outline)|What your general progression should look like
-|[4. Dailies Reference](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/4.-Dailies-&-Weeklies-Reference)|Dailies & weeklies important to clear CW
-|[5. Equipment Reference](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/5.-Equipment-Reference)|Equipment goals & upgrade order
-|[6. Drop% & Meso% Equips](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/6.-Drop%25-&-Meso%25-Equips)|Drop equips & upgrade order
-|[7. Buff Reference](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/7.-Buff-Reference)|All buff skills & items necessary to min-max power
-|[8. Class Recommendations](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/8.-Class-Recommendations)|Class recommendations
-|[9. Starforce Guide](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/9.-Starforce-Guide)|Meso-Optimizing Starforce
+|[1. FAQ](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/01.-FAQ)|Answers to common questions about CW
+|[2. Event Guide](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/02.-Event-Guide)|Important dates & event overview  
+|[3. Progression Outline](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/03.-Progression-Outline)|What your general progression should look like
+|[4. Dailies Reference](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/04.-Dailies-&-Weeklies-Reference)|Dailies & weeklies important to clear CW
+|[5. Equipment Reference](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/05.-Equipment-Reference)|Equipment goals & upgrade order
+|[6. Drop% & Meso% Equips](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/06.-Drop%25-&-Meso%25-Equips)|Drop equips & upgrade order
+|[7. Buff Reference](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/07.-Buff-Reference)|All buff skills & items necessary to min-max power
+|[8. Class Recommendations](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/08.-Class-Recommendations)|Class recommendations
+|[9. Starforce Guide](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/09.-Starforce-Guide)|Meso-Optimizing Starforce
 |[10. Potential Guide](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/10.-Potential-Guide-(Cubing))|Meso-Optimizing Potential
 |[11. Bonus Stat Guide](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/11.-Bonus-Stat-Guide-(Flaming))|Optimizing Bonus Stats
 |[12. Crafting Guide](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/12.-Crafting-Guide)|What to craft and how to level
