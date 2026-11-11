@@ -13,4 +13,4 @@
 [13. Crafting Guide](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/Crafting-Guide)  
 [14. Familiar Guide](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/Familiar-Guide)  
 [15. Financial Breakdown](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/Financial-Breakdown)  
-[16. Tips](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/Tips)  
+[16. General Tips](https://github.com/SkywardSequoia/Maplestory-CW4-Guide/wiki/General-Tips)  
